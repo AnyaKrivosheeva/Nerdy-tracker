@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
-import type { MediaType } from "../types/media";
+import type { MediaType, MediaUnion } from "../types/media";
 import Button from "./UI/Button";
 
 type Props = {
     type: MediaType;
-    onAdd: (data: any) => void;
+    onAdd: (data: MediaUnion) => void;
 }
 
 export default function MediaForm(props: Props) {

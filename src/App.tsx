@@ -1,5 +1,5 @@
 import NavBar from "./components/NavBar"
-import type { Book, Game, MediaState, MediaType, Movie, Series } from "./types/media"
+import type { MediaState, MediaType, MediaUnion } from "./types/media"
 import MediaForm from "./components/MediaForm";
 import Filter from "./components/Filter";
 import type { FilterMedia, SortType } from "./types/filters";
@@ -50,7 +50,7 @@ function App() {
     return sorted;
   }, [filteredItems, sortType])
 
-  const addItem = (item: Movie | Series | Book | Game) => {
+  const addItem = (item: MediaUnion) => {
     setMedia(prev => ({
       ...prev,
       [activeCategory]: [...prev[activeCategory], item]
