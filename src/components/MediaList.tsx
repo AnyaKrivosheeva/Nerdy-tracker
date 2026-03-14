@@ -15,7 +15,7 @@ export default function MediaList(props: Props) {
     } = props;
 
     if (items.length === 0) {
-        return <p>No items yet</p>
+        return <p className="text-white/90 text-center">No items yet</p>
     }
 
     return (
